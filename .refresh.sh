@@ -3,12 +3,12 @@
 git add .
 git commit -m "refresh"
 
-if ! git push origin master; then
+if ! git push origin main; then
     echo "pulling last commits from the main repository folder"
     
-    if git pull --rebase origin master; then
+    if git pull --rebase origin main; then
         echo "you are now up to date"
-        git push origin master
+        git push origin main
         
     else
         echo -e "There is a \e[31mConflict\e[0m"
